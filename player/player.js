@@ -70,6 +70,7 @@ const Player = (() => {
   function here(t) {
     const v = VIDEOS[cur - 1], i = chapterAt(v, t); if (i === at) return; at = i;
     $('.stops').querySelectorAll('a').forEach((a, k) => k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    const box = $('.stops'), row = box.querySelectorAll('li')[i]; if (box.scrollHeight > box.clientHeight + 4) { const y = row.getBoundingClientRect().top - box.getBoundingClientRect().top; if (y < 0 || y > box.clientHeight - row.offsetHeight) box.scrollTop += y - box.clientHeight / 3; } // a list that scrolls by itself follows along
     const to = v.ch[i][3], see = $('.see'); see.hidden = !to; if (!to) return;
     see.href = me.engine + '#' + to.slice(1); see.textContent = (to[0] === '!' ? 'Try it in 3D: ' : 'See it in 3D: ') + to.slice(1).replace(/-/g, ' '); see.style.setProperty('--c', `var(--${v.ch[i][2]})`);
   }

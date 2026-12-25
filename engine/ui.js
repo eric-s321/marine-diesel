@@ -139,6 +139,7 @@ function select(id, line, from) {
 function openLine(l) { S.line = l; S.sel = null; S.ride = l; S.verdict = ''; if (l in V_on && !V_on[l]) { V_on[l] = true; switches(); } card(); apply(); }
 function close() { S.sel = S.line = S.ride = null; S.verdict = ''; card(); apply(!!S.fault && !S.mystery); if (!S.fault || S.mystery) home('engine'); }
 function keepInView(id) { const b = $('.scroll'), p = MAP.at[id] || { cyl: [960], crank: [1262], hx: [1330] }[id]; if (!p || b.scrollWidth <= b.clientWidth + 4) return; b.scrollTo({ left: p[0] / 2000 * b.scrollWidth - b.clientWidth / 2, behavior: calm ? 'auto' : 'smooth' }); }
+matchMedia('(orientation:landscape)').addEventListener('change', () => { if (S.sel || S.line || S.fault) setTimeout(() => { if (!wideLayout.matches) $('#card').scrollIntoView({ block: 'start' }); }, 250); }); // turned the phone: keep the place
 const showCard = () => { if (!wideLayout.matches) $('#card').scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' }); };
 function breakIt(f, mystery) {
   if (!S.fault) S.thr0 = V.thr; settle(); Object.assign(S, { fault: f, t: 0, st: 0, mystery: !!mystery, fixing: false, step: 0, hint: false, sel: null, line: null, ride: null, verdict: '' }); if (!S.run) running(true);
@@ -222,7 +223,7 @@ const tag = $('.tag'), lead = $('.lead');
 function placeTag() {
   const open = S.fault && !S.mystery && !S.sel && !S.line, step = open && S.fixing ? stepNow() : null, id = S.hov && S.hov !== S.sel ? S.hov : S.sel || (step ? (step.view ? null : step.at) : open ? S.fault.at : null); if (!id || !E) { tag.style.opacity = 0; lead.style.opacity = 0; return; }
   const v = $('.view'), W = v.clientWidth, H = v.clientHeight, [x, y, z] = E.project(E.bad && id === E.bad && S.fault.tagAt || E.anchor(id)), c = open && id === E.bad ? 'var(--bad)' : step && id === step.at ? col(step.line || STOPS[id].line[STOPS[id].line.length - 1]) : col(S.sel === id && S.ride ? S.ride : STOPS[id].line[0]), n = open && id === S.fault.at && E.bad && S.fault.tag || STOPS[id].name; if (tag.textContent !== n) tag.textContent = n; tag.style.color = c;
-  const w = tag.offsetWidth, off = z > 1 || x < -20 || y < -20 || x > W + 20 || y > H + 20, side = E.inset ? -1 : x > W * .5 ? 1 : -1, clear = 250 / E.C.r * H / 2 * Math.min(1, W / H * 1.12), lx = clamp(side > 0 ? Math.max(x + 46, W / 2 + clear) : Math.min(x - 46, W / 2 - clear) - w, 12, Math.max(12, W - w - 12)), ly = clamp(y - (y > H * .4 ? 62 : -46), 58, H - 34);
+  const w = tag.offsetWidth, off = z > 1 || x < -20 || y < -20 || x > W + 20 || y > H + 20, side = E.inset ? -1 : x > W * .5 ? 1 : -1, clear = 250 / E.C.r * H / 2 * Math.min(1, W / H * 1.12), lx = clamp(side > 0 ? Math.max(x + 46, W / 2 + clear) : Math.min(x - 46, W / 2 - clear) - w, 12, Math.max(12, W - w - 12)), ly = clamp(y - (y > H * .4 ? 62 : -46), 10, H - 34);
   tag.style.transform = `translate(${lx.toFixed(1)}px,${ly.toFixed(1)}px)`; tag.style.opacity = off ? 0 : 1; lead.style.opacity = off ? 0 : 1; const ex = clamp(x, lx, lx + w), ey = ly + (y > ly + 12 ? 28 : -4); lead.firstElementChild.setAttribute('d', `M${ex.toFixed(1)} ${ey.toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}`); lead.firstElementChild.style.stroke = c; lead.lastElementChild.setAttribute('cx', x.toFixed(1)); lead.lastElementChild.setAttribute('cy', y.toFixed(1)); lead.lastElementChild.style.fill = c;
 }
 
