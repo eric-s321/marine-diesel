@@ -1,0 +1,51 @@
+/* The chapter lines, the links into the videos, and the player that opens over the page. Colors and fonts come from the page. */
+.watch{display:inline-flex;align-items:center;gap:7px;min-height:32px;color:var(--c,var(--power));text-decoration:none}
+.watch span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.watch:hover span{text-decoration-thickness:2px}
+.tri{width:.72em;height:.84em;flex:none}
+@media(pointer:coarse){.watch{min-height:44px}}
+
+/* A video as a line on the map: one stop per chapter, in the color of the line it is about */
+.rail{list-style:none;margin:0;padding:0}
+.rail li{position:relative}
+.rail li:not(:last-child)::before{content:"";position:absolute;left:8px;top:18px;height:100%;width:5px;background:var(--c)}
+.rail a{position:relative;display:grid;grid-template-columns:21px 2.7em minmax(0,1fr);gap:0 11px;min-height:36px;padding:6px 8px 6px 0;color:var(--ink);text-decoration:none;line-height:1.45}
+.rail a::before{content:"";box-sizing:border-box;width:21px;height:21px;margin-top:1px;border-radius:50%;border:5px solid var(--c);background:var(--bg)}
+.rail time{color:var(--soft);font-variant-numeric:tabular-nums}
+.rail a:hover span{text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:4px}
+@media(pointer:coarse){.rail a{min-height:44px;padding-block:10px}.rail li:not(:last-child)::before{top:22px}}
+
+html:has(.player[open]){overflow:hidden}
+.player{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0 max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--bg);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
+.player[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr;align-content:start}
+.player::backdrop{background:var(--bg)}
+.player .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:8px}
+.player h2{font:400 28px/1.15 var(--hand);margin:0}
+.player .shut{min-height:44px;padding:0 10px;margin-right:-10px;font:inherit;color:var(--soft);background:none;border:0;cursor:pointer}
+.player .screen{position:relative;background:#0a0c0f;margin-inline:-16px}
+.player video{display:block;width:100%;aspect-ratio:16/9;background:#0d0f13}
+.player .wait{position:absolute;inset:auto 0 0;padding:12px 16px;background:#0d0f13e8;color:var(--ink);text-align:center}
+.player .wait[hidden]{display:none}
+.player .again{font:inherit;color:var(--power);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.player .foot{display:flex;flex-direction:column;gap:6px;padding-top:12px}
+.player .see{align-self:start;display:inline-flex;align-items:center;min-height:44px;border:2px solid var(--c);border-radius:22px;padding:6px 16px;line-height:1.25;color:var(--ink);text-decoration:none}
+.player .see:hover{background:var(--lift)}
+.player .see[hidden]{display:none}
+.player .six{display:flex;flex-wrap:wrap;gap:0 20px;order:3;margin-top:10px;border-top:1px solid var(--rule);padding-top:8px}
+.player .six a{display:inline-flex;align-items:center;min-height:40px;color:var(--soft);text-decoration:none}
+.player .six a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.player .six a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--power);text-decoration-thickness:3px;text-underline-offset:7px}
+.player .stops{padding-top:12px}
+.player .rail a[aria-current]::before{background:var(--c)}
+.player .rail a[aria-current] span{font-weight:700}
+/* phones and narrow panes: the film stays put while the stops scroll under it */
+@media(max-width:899px){.player .bar{position:sticky;top:0;z-index:2;background:var(--bg)}.player .screen{position:sticky;top:60px;z-index:2}.player .foot{order:1}.player .stops{order:2}.player .foot{display:contents}.player .see{order:1;margin-top:12px}}
+@media(min-width:900px){
+  .player[open]{grid-template-columns:minmax(0,1fr) minmax(280px,330px);grid-template-rows:auto auto 1fr;column-gap:26px;padding-inline:26px;overflow:hidden}
+  .player .bar{grid-column:1/-1}
+  .player .screen{margin:0;justify-self:center;width:min(100%,calc((100dvh - 200px)*16/9))}
+  .player video{border-radius:6px}
+  .player .stops{grid-column:2;grid-row:2/-1;overflow-y:auto;padding:0;align-self:stretch;min-height:0;scrollbar-width:thin;scrollbar-color:#3a424c transparent}
+  .player .foot{grid-column:1;align-self:start}
+}
+@media(max-height:460px) and (orientation:landscape){.player .bar,.player .screen{position:static}}
