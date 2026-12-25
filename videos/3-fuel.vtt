@@ -1,0 +1,403 @@
+WEBVTT
+
+00:00.600 --> 00:05.035
+Back to our map. Last time we were in the cylinder, and the question was how
+
+00:05.055 --> 00:09.609
+the fuel gets there. So this time, we're riding the fuel line, from one end to
+
+00:09.629 --> 00:10.195
+the other.
+
+00:11.265 --> 00:16.385
+Let's start with how small a job this is. The engine I'm using for numbers is a
+
+00:16.405 --> 00:21.330
+thirty horsepower, three cylinder diesel. Running hard, at about thirty-five
+
+00:21.350 --> 00:26.341
+hundred turns a minute, it burns six point seven liters an hour. That's a bit
+
+00:26.361 --> 00:27.512
+under two gallons.
+
+00:27.932 --> 00:32.908
+So how many sprays is that? Half of thirty-five hundred, times three cylinders,
+
+00:32.928 --> 00:37.650
+times sixty minutes. About three hundred and fifteen thousand sprays, every
+
+00:37.670 --> 00:37.967
+hour.
+
+00:38.337 --> 00:43.064
+So each one is sixty-seven hundred milliliters, divided by three hundred
+
+00:43.084 --> 00:48.207
+fifteen thousand. That's about a fiftieth of a milliliter. A drop of water off
+
+00:48.227 --> 00:53.086
+a faucet is more like a twentieth. So each spray is less than half a drop.
+
+00:53.706 --> 00:57.805
+And that half a drop has to be squeezed hard enough to turn into mist,
+
+00:57.825 --> 01:02.454
+delivered in about a thousandth of a second, and it has to be the same in every
+
+01:02.474 --> 01:02.984
+cylinder.
+
+01:03.404 --> 01:08.286
+So the fuel system is fussy about three things. The fuel has to be clean. There
+
+01:08.306 --> 01:12.630
+can't be any air in it. And at the very end, it needs a huge amount of
+
+01:12.650 --> 01:16.726
+pressure. Every part on this line is there for one of those three.
+
+01:17.896 --> 01:22.860
+Here's that line on the engine. Tank, first filter, lift pump, fine filter,
+
+01:22.880 --> 01:27.578
+injection pump, injectors. And I want to point out something that isn't
+
+01:27.598 --> 01:30.702
+obvious. The lift pump splits this line in two.
+
+01:31.071 --> 01:35.632
+Everything before it, the pump is sucking on, like a straw. Everything after it
+
+01:35.652 --> 01:36.560
+is being pushed.
+
+01:36.980 --> 01:41.509
+Why should you care? Because of what happens when there's a leak. On the push
+
+01:41.529 --> 01:46.175
+side, a leak drips fuel. You'll see it, and you'll smell it. But on the suction
+
+01:46.195 --> 01:50.783
+side, a leak usually doesn't drip at all. It sucks air in. And you won't see a
+
+01:50.803 --> 01:53.204
+thing. The engine just starts to stumble.
+
+01:53.574 --> 01:57.661
+So if you've got air in your fuel, and everything looks dry, look before the
+
+01:57.681 --> 01:58.201
+lift pump.
+
+01:59.371 --> 02:04.134
+The first stop after the tank is this filter. Let's slice it open. Fuel comes
+
+02:04.154 --> 02:08.792
+in here, and swirls down toward this clear bowl. Now, water is heavier than
+
+02:08.812 --> 02:13.699
+diesel. So the water, and the bigger bits of dirt, sink to the bottom, and stay
+
+02:13.719 --> 02:14.072
+there.
+
+02:14.442 --> 02:18.969
+The fuel goes on through this paper element, up the middle, and out. And that's
+
+02:18.989 --> 02:23.517
+why there's a drain at the bottom. You open it, let the water out, and close it
+
+02:23.537 --> 02:23.862
+again.
+
+02:24.232 --> 02:28.864
+Where does the water come from? A lot of it comes out of the air. A half-empty
+
+02:28.884 --> 02:33.575
+tank breathes in damp air, and on a cold night, that dampness turns to drops on
+
+02:33.595 --> 02:38.286
+the inside of the tank. Then things start to grow, in the layer where the water
+
+02:38.306 --> 02:42.222
+touches the fuel. That's the slime you hear people complain about.
+
+02:43.292 --> 02:48.133
+Then comes the lift pump, which just nudges the fuel along, at a few pounds of
+
+02:48.153 --> 02:52.683
+pressure. And then the fine filter. Let me give you a feel for the sizes.
+
+02:53.053 --> 02:58.079
+A human hair is about seventy microns across. The first filter stops things
+
+02:58.099 --> 03:03.057
+down to about ten, or maybe thirty. The fine filter gets down to somewhere
+
+03:03.077 --> 03:07.766
+between two and ten. That's about the size of a single red blood cell.
+
+03:08.236 --> 03:12.634
+So why on earth does diesel need to be that clean? The answer is in the next
+
+03:12.654 --> 03:12.925
+part.
+
+03:14.095 --> 03:18.910
+This is the heart of the whole fuel system. It's a steel plunger, inside a
+
+03:18.930 --> 03:23.876
+steel sleeve. I've made the sleeve clear, so you can see in. And the plunger
+
+03:23.896 --> 03:27.601
+fits so closely, that the gap is only a few microns wide.
+
+03:27.971 --> 03:32.619
+There's no rubber ring. No seal. The fit is the seal. And the only thing
+
+03:32.639 --> 03:37.481
+keeping those two pieces of steel from scraping, is the diesel itself. So a
+
+03:37.501 --> 03:42.408
+speck of grit, or a drop of water, goes straight into that gap. This is what
+
+03:42.428 --> 03:44.418
+all the filters are protecting.
+
+03:44.938 --> 03:49.669
+Now here's how it works. A cam underneath pushes the plunger up. The same
+
+03:49.689 --> 03:51.491
+distance, every single time.
+
+03:51.811 --> 03:56.570
+There's a little window in the side of the sleeve, where the fuel comes in. As
+
+03:56.590 --> 04:01.165
+the plunger rises, its top edge covers the window. Now the fuel is trapped.
+
+04:01.185 --> 04:06.005
+It's got nowhere to go but up, toward the injector. And because a liquid hardly
+
+04:06.025 --> 04:08.456
+squeezes at all, the pressure shoots up.
+
+04:08.826 --> 04:13.289
+But look at this slanted edge, cut into the side of the plunger. When the
+
+04:13.309 --> 04:18.018
+slanted edge reaches the window, the trapped fuel has an escape. The pressure
+
+04:18.038 --> 04:20.290
+collapses, and the spray stops. Dead.
+
+04:21.360 --> 04:25.912
+So here's the clever bit. What if I twist the plunger? On the left, I'll twist
+
+04:25.932 --> 04:28.257
+it one way. On the right, the other way.
+
+04:28.627 --> 04:33.735
+Now push them both up, exactly the same distance. On the left, the slanted edge
+
+04:33.755 --> 04:38.669
+gets to the window almost right away. So only a little of the stroke counts.
+
+04:38.689 --> 04:43.604
+Less fuel. On the right, it gets there late. Most of the stroke counts. More
+
+04:43.624 --> 04:43.928
+fuel.
+
+04:44.398 --> 04:48.608
+That's the whole trick. The pump always makes the same move. Twisting the
+
+04:48.628 --> 04:51.911
+plunger just decides how much of that move does any work.
+
+04:53.181 --> 04:57.601
+So who does the twisting? You'd think it's you, with the throttle. But it's
+
+04:57.621 --> 05:00.916
+not, not directly. It's a mechanism called the governor.
+
+05:01.286 --> 05:05.821
+These two weights spin around with the pump. The faster they spin, the harder
+
+05:05.841 --> 05:10.375
+they swing outward. And when they swing out, they push this bar, which twists
+
+05:10.395 --> 05:12.149
+the plungers toward less fuel.
+
+05:12.519 --> 05:16.919
+A spring pushes back, toward more. And your throttle lever? It just squeezes
+
+05:16.939 --> 05:17.617
+that spring.
+
+05:18.037 --> 05:22.666
+So you're not really asking for fuel. You're asking for a speed. It's cruise
+
+05:22.686 --> 05:27.193
+control. Say the boat hits a wave, and the engine starts to slow down. The
+
+05:27.213 --> 05:31.720
+weights drop in, the spring wins, and the engine gets more fuel, until the
+
+05:31.740 --> 05:34.412
+speed comes back. You never touched a thing.
+
+05:34.882 --> 05:39.520
+And that explains something. If the propeller's fouled with weed, the engine
+
+05:39.540 --> 05:44.118
+can't reach the speed you asked for. So the governor keeps adding fuel, and
+
+05:44.138 --> 05:48.470
+adding fuel, until there's more than the air can burn. Black smoke. The
+
+05:48.490 --> 05:52.454
+governor isn't broken. It's doing exactly what you told it to do.
+
+05:52.924 --> 05:57.640
+And stopping the engine? There's no spark to switch off. So on an engine like
+
+05:57.660 --> 06:01.022
+this one, stopping just means cutting the fuel to zero.
+
+06:02.192 --> 06:07.069
+Last stop. The injector. Fuel comes down this narrow passage, into a little
+
+06:07.089 --> 06:11.444
+chamber around a needle. And a strong spring holds the needle shut.
+
+06:11.814 --> 06:16.394
+The needle doesn't know anything about timing. It's just a valve with a spring
+
+06:16.414 --> 06:20.994
+on it. But when the pressure gets to about seventeen hundred pounds per square
+
+06:21.014 --> 06:25.535
+inch, the fuel shoves the needle up off its seat, and sprays out through tiny
+
+06:25.555 --> 06:29.841
+holes, as mist. The instant the pressure drops, the spring snaps it shut.
+
+06:30.261 --> 06:34.886
+It has to snap. If it dribbles instead, you get drops instead of mist, and
+
+06:34.906 --> 06:37.900
+drops don't burn well. That's smoke, and carbon.
+
+06:38.270 --> 06:43.250
+A tiny bit of fuel also leaks up past the needle, on purpose, to keep it moving
+
+06:43.270 --> 06:47.047
+freely. That goes back to the tank, through the return line.
+
+06:48.217 --> 06:52.870
+Okay. Now you can see why air is such a disaster. Here's the pump, the pipe,
+
+06:52.890 --> 06:55.145
+and the injector, all full of liquid.
+
+06:55.515 --> 06:59.787
+Push on the liquid, and it hardly gives at all. Squeezing diesel up to
+
+06:59.807 --> 07:04.570
+seventeen hundred pounds shrinks it by less than one percent. So the push goes
+
+07:04.590 --> 07:07.206
+straight through, and the needle pops open.
+
+07:07.676 --> 07:12.037
+Now let's put a bubble in there. Air is squashy. To get it up to seventeen
+
+07:12.057 --> 07:16.418
+hundred pounds, you have to squash it down to less than a hundredth of its
+
+07:16.438 --> 07:16.714
+size.
+
+07:17.084 --> 07:21.778
+And remember, the pump only moves half a drop per stroke. So the plunger goes
+
+07:21.798 --> 07:26.431
+up, and all it does is squash the bubble. It comes back down, and the bubble
+
+07:26.451 --> 07:28.697
+springs back. The needle never moves.
+
+07:29.117 --> 07:33.291
+A bubble not much bigger than an eighth of an inch is enough to swallow the
+
+07:33.311 --> 07:34.074
+entire stroke.
+
+07:34.494 --> 07:38.993
+So that's why, any time you open up the fuel system to change a filter, you
+
+07:39.013 --> 07:43.693
+have to bleed it afterward. You're just chasing the bubbles out. And you do it
+
+07:43.713 --> 07:48.392
+in the order the fuel flows. Filters first, then the pump, then the injectors.
+
+07:49.562 --> 07:54.287
+One quick note. Newer engines do this last part differently. Instead of a
+
+07:54.307 --> 07:59.031
+separate plunger for each cylinder, one pump keeps a thick pipe, called a
+
+07:59.051 --> 08:04.036
+common rail, at enormous pressure all the time. Often twenty thousand pounds,
+
+08:04.056 --> 08:07.740
+or more. And a computer opens each injector electrically.
+
+08:08.160 --> 08:12.722
+But it still needs the same three things. Clean, no air, high pressure. It's
+
+08:12.742 --> 08:14.470
+just even fussier about them.
+
+08:15.640 --> 08:20.200
+So let's go back to the map, and use it. Say you're coming into a harbor. The
+
+08:20.220 --> 08:24.424
+water's rough. And the engine slows down, and dies. What's on the line?
+
+08:24.794 --> 08:29.741
+The tank just got shaken up, so all the crud on the bottom got stirred into the
+
+08:29.761 --> 08:34.644
+fuel. And it clogged the first filter. Everything after it starves. That's why
+
+08:34.664 --> 08:39.359
+this always seems to happen at the worst possible time, in rough water. And
+
+08:39.379 --> 08:41.622
+it's why people carry spare filters.
+
+08:42.092 --> 08:46.794
+Or, you just changed a filter, and now it won't start. What changed? You let
+
+08:46.814 --> 08:48.037
+air in. So bleed it.
+
+08:48.507 --> 08:52.260
+You didn't need a troubleshooting chart for that. You just walked down the
+
+08:52.280 --> 08:52.515
+line.
+
+08:53.035 --> 08:57.660
+Next time, we follow the oil. Remember those seven thousand pound hits? They
+
+08:57.680 --> 09:02.244
+all land on a spinning crankshaft. And somehow, the metal never touches the
+
+09:02.264 --> 09:03.833
+metal. I'll see you there.
