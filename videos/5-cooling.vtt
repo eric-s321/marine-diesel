@@ -1,0 +1,322 @@
+WEBVTT
+
+00:00.600 --> 00:05.120
+Back to the map. This time we've got two lines to follow at once. Coolant,
+
+00:05.140 --> 00:09.293
+which goes round and round. And seawater, which just passes through.
+
+00:10.363 --> 00:15.343
+Let's start with why any of this is needed. The engine I'm using for numbers
+
+00:15.363 --> 00:20.541
+burns six point seven liters of diesel an hour, running hard. Every liter holds
+
+00:20.561 --> 00:25.409
+about ten kilowatt hours of energy. So that's about sixty-seven kilowatts,
+
+00:25.429 --> 00:26.002
+going in.
+
+00:26.372 --> 00:30.867
+And out at the shaft, we get about twenty. So where's the other forty-seven?
+
+00:30.887 --> 00:35.501
+It's all heat. Roughly half goes out with the exhaust. The rest soaks into the
+
+00:35.521 --> 00:38.710
+metal and the oil, and something has to carry it away.
+
+00:39.130 --> 00:44.119
+Forty-seven kilowatts, is about thirty electric space heaters, all going full
+
+00:44.139 --> 00:49.258
+blast, inside a box not much bigger than a suitcase. And the fire in the middle
+
+00:49.278 --> 00:54.332
+is hot enough to melt the engine around it. So cooling isn't an extra. Without
+
+00:54.352 --> 00:55.763
+it, there's no engine.
+
+00:57.033 --> 01:01.563
+So here's an idea. You're floating in cold water. Why not just pump that
+
+01:01.583 --> 01:06.176
+straight through the engine? And some older engines do exactly that. It's
+
+01:06.196 --> 01:09.526
+called raw water cooling. But there are two problems.
+
+01:09.896 --> 01:14.569
+Salt water eats iron. And if you let seawater get too hot, somewhere around a
+
+01:14.589 --> 01:19.262
+hundred and fifty Fahrenheit, the salts start to come out of it, and stick to
+
+01:19.282 --> 01:22.857
+the inside of the passages, like the scale in a tea kettle.
+
+01:23.227 --> 01:27.742
+So those engines have to run cool, around a hundred and forty. And a diesel
+
+01:27.762 --> 01:30.886
+would much rather be up around a hundred and eighty.
+
+01:31.306 --> 01:36.338
+So most engines use two loops. Clean coolant stays inside the engine. Seawater
+
+01:36.358 --> 01:39.836
+stays outside. And they only ever meet through a wall.
+
+01:41.106 --> 01:45.887
+Here's the inside loop, on the engine. The coolant pump is on the front, turned
+
+01:45.907 --> 01:50.324
+by the belt. It pushes coolant into the block, around the outside of each
+
+01:50.344 --> 01:55.065
+cylinder. Then up through the head, which is the hottest part of all. And then
+
+01:55.085 --> 01:56.645
+it gets to the thermostat.
+
+01:57.815 --> 02:02.800
+Let's cut the thermostat open. There's no sensor, and no wires. There's just a
+
+02:02.820 --> 02:07.868
+little capsule, full of wax. When the engine's cold, the wax is solid, and this
+
+02:07.888 --> 02:08.766
+valve is shut.
+
+02:09.086 --> 02:14.007
+So the coolant takes a shortcut, straight back to the pump. It just goes round
+
+02:14.027 --> 02:18.821
+and round inside the engine, and doesn't get cooled at all. Which is exactly
+
+02:18.841 --> 02:22.559
+what you want, because a cold engine needs to warm up fast.
+
+02:22.979 --> 02:27.683
+Then, at about a hundred and sixty Fahrenheit, the wax starts to melt. And
+
+02:27.703 --> 02:32.536
+melting wax swells up. It pushes the valve open, and now the coolant can get
+
+02:32.556 --> 02:36.750
+out to the heat exchanger. The hotter it gets, the wider it opens.
+
+02:37.220 --> 02:41.656
+So people think of the thermostat as the thing that cools the engine. It's
+
+02:41.676 --> 02:46.113
+really the opposite. It's the thing that keeps it hot enough. If it sticks
+
+02:46.133 --> 02:50.810
+open, the engine never warms up. And if it sticks shut, the coolant never gets
+
+02:50.830 --> 02:53.399
+out to be cooled, and the engine overheats.
+
+02:54.669 --> 02:59.637
+Next stop, the heat exchanger. From the outside, it's just a big tube. Inside,
+
+02:59.657 --> 03:04.368
+it's a bundle of little tubes. The seawater runs through the inside of the
+
+03:04.388 --> 03:09.228
+little tubes. The hot coolant runs around the outside of them. The heat goes
+
+03:09.248 --> 03:12.489
+right through the metal wall. The water never does.
+
+03:12.909 --> 03:17.644
+Why so many little tubes? Because heat needs surface. The same water, split
+
+03:17.664 --> 03:21.068
+into lots of little streams, touches a lot more metal.
+
+03:21.488 --> 03:26.140
+And that tells you how it fails. Scale, or bits of junk, plug up some of the
+
+03:26.160 --> 03:30.873
+tubes. Now there's less surface. At low speed there isn't much heat, so you'd
+
+03:30.893 --> 03:34.807
+never notice. But push the engine hard, and the gauge creeps up.
+
+03:35.177 --> 03:39.520
+So an engine that only overheats when you work it hard, is often telling you
+
+03:39.540 --> 03:41.643
+the heat exchanger's getting blocked.
+
+03:42.113 --> 03:46.673
+One more thing in here. The anode. It's a little stick of zinc, screwed in
+
+03:46.693 --> 03:51.500
+where the seawater is. Salt water, plus two different metals, makes a battery.
+
+03:51.520 --> 03:54.966
+And something's going to get eaten. The zinc volunteers.
+
+03:55.336 --> 03:59.686
+When it's gone, the next thing to get eaten is the heat exchanger itself. So
+
+03:59.706 --> 04:02.331
+that's why you change it, before it's used up.
+
+04:03.601 --> 04:08.288
+Now the outside loop. Seawater comes in through the seacock, and the strainer,
+
+04:08.308 --> 04:12.814
+and gets to the raw water pump. Inside, there's a rubber wheel, with floppy
+
+04:12.834 --> 04:16.133
+blades. And on one side, there's a bump in the housing.
+
+04:16.503 --> 04:20.860
+When the blades hit the bump, they fold over, and squeeze the water out. When
+
+04:20.880 --> 04:25.351
+they come off the bump, they spring back straight, and suck more water in. It's
+
+04:25.371 --> 04:29.614
+simple, it can pull water up from below, and it doesn't mind a little sand.
+
+04:30.084 --> 04:35.042
+But it's got one weakness. Rubber rubbing on metal has to stay wet. The water
+
+04:35.062 --> 04:40.020
+is its only lubricant. So say you forget to open the seacock. Run it dry, and
+
+04:40.040 --> 04:42.541
+it can be ruined in less than a minute.
+
+04:42.911 --> 04:47.471
+The blades tear off. And where do they go? Down the line, and into the heat
+
+04:47.491 --> 04:52.295
+exchanger. So when you change a broken impeller, count the pieces. If there's a
+
+04:52.315 --> 04:55.409
+blade missing, it's downstream, blocking something.
+
+04:56.679 --> 05:01.400
+After the heat exchanger, the seawater has one job left. The exhaust coming out
+
+05:01.420 --> 05:05.782
+of a diesel can be anywhere from four hundred and fifty, to eight hundred
+
+05:05.802 --> 05:10.523
+degrees Fahrenheit. You can't run that through a rubber hose. So right here, at
+
+05:10.543 --> 05:14.184
+the mixing elbow, the seawater gets sprayed straight into it.
+
+05:14.554 --> 05:19.152
+The water soaks up the heat, and by the time it all gets to the hose, it's cool
+
+05:19.172 --> 05:21.899
+enough for rubber. That's called a wet exhaust.
+
+05:22.319 --> 05:26.966
+And it gives you a free gauge. Every time you start the engine, look over the
+
+05:26.986 --> 05:31.755
+side. If water's spitting out with the exhaust, then the whole seawater line is
+
+05:31.775 --> 05:36.180
+working. The seacock, the strainer, the pump, the heat exchanger, and the
+
+05:36.200 --> 05:38.484
+elbow. One glance, checks five things.
+
+05:39.754 --> 05:44.435
+But look at what we've just built. We've connected the ocean, to the engine's
+
+05:44.455 --> 05:49.137
+exhaust pipe. And on a lot of sailboats, the engine sits low, right down near
+
+05:49.157 --> 05:49.991
+the waterline.
+
+05:50.361 --> 05:55.245
+If seawater ever fills that pipe, it'll run back into the cylinders. And water
+
+05:55.265 --> 06:00.023
+doesn't squeeze. The piston comes up, hits solid water, and something bends.
+
+06:00.443 --> 06:04.968
+So there are a few guards. The elbow's up high. The muffler's down low, so
+
+06:04.988 --> 06:09.512
+water drains into it, and not into the engine. And if the elbow isn't well
+
+06:09.532 --> 06:12.828
+above the waterline, there needs to be a siphon break.
+
+06:13.198 --> 06:17.728
+That's a loop in the hose, that goes up high, with a little valve at the top
+
+06:17.748 --> 06:22.217
+that lets in air. Without it, the sea can keep siphoning in, even after the
+
+06:22.237 --> 06:23.235
+engine's stopped.
+
+06:23.755 --> 06:28.366
+And here's one that catches people out. Say the engine won't start, and you
+
+06:28.386 --> 06:32.873
+just keep cranking, and cranking. Every turn pumps more seawater into the
+
+06:32.893 --> 06:37.627
+muffler. But there's no exhaust to blow it out. So it fills, and it backs up,
+
+06:37.647 --> 06:39.170
+and it floods the engine.
+
+06:39.590 --> 06:44.086
+So if it doesn't catch after a few tries, close the seacock while you crank.
+
+06:44.106 --> 06:46.106
+And open it, the second it starts.
+
+06:47.376 --> 06:51.837
+So let's use the map. The temperature's climbing. Which line is it? Look over
+
+06:51.857 --> 06:52.709
+the side first.
+
+06:53.079 --> 06:57.598
+If there's no water coming out, it's the blue line. So walk down it. Is the
+
+06:57.618 --> 07:01.532
+seacock shut? Is the strainer full of weed? Is the impeller gone?
+
+07:01.952 --> 07:06.527
+If there's plenty of water coming out, then it's probably the green line. Is
+
+07:06.547 --> 07:11.242
+the coolant low? Is the belt slipping? Is the thermostat stuck? One look, just
+
+07:11.262 --> 07:12.693
+cut the problem in half.
+
+07:13.163 --> 07:17.739
+And be careful. Never open the filler cap when the engine's hot. That loop is
+
+07:17.759 --> 07:22.274
+under pressure, and the coolant can be hotter than its normal boiling point.
+
+07:22.294 --> 07:24.661
+Open the cap, and it flashes into steam.
+
+07:25.281 --> 07:29.247
+So that's all five lines. In the last video, we'll put the whole thing
+
+07:29.267 --> 07:32.664
+together, start it up, and watch it run. I'll see you there.
