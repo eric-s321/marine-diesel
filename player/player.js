@@ -24,18 +24,19 @@ const Player = (() => {
     <div class="foot"><a class="see"></a><nav class="six" aria-label="All six videos">${VIDEOS.map((v, i) => link(i + 1, 0, `${i + 1} ${v.name}`)).join('')}</nav></div>`;
   document.body.append(dlg);
   const $ = s => dlg.querySelector(s), film = $('video'), wait = $('.wait');
-  let cur = 0, want = 0, whole = null, at = -1, tries = 0;
+  let cur = 0, want = 0, at = -1, tries = 0, placed = true;
 
   function show(n) {
     const v = VIDEOS[n - 1]; cur = n; at = -1; $('h2').textContent = `${n} ${v.name}`; $('.stops').innerHTML = rail(n);
     $('.six').querySelectorAll('a').forEach((a, i) => i + 1 === n ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-    if (whole) { URL.revokeObjectURL(whole); whole = null; } tries++; say('');
-    film.replaceChildren(); const cc = document.createElement('track'); Object.assign(cc, { kind: 'captions', srclang: 'en', label: 'English', src: me.videos + v.file + '.vtt' }); film.append(cc);
   }
+  const url = () => me.videos + VIDEOS[cur - 1].file + '.mp4', mark = () => want ? `#t=${want.toFixed(2)}` : '';
+  /** Start loading. The first try names the moment in the address; the second asks for the plain film and jumps once it can. */
+  function load(plain) { tries = plain ? 2 : 1; placed = false; say(''); film.replaceChildren(); film.src = url() + (plain ? '' : mark()); film.load(); }
   /** Go to a moment. The extra twentieth of a second lands safely inside the chapter, not on the last frame of the one before. */
   function seek(t, fresh) {
     want = t ? t + .05 : 0;
-    if (fresh || !film.src) { film.src = me.videos + VIDEOS[cur - 1].file + '.mp4' + (want ? `#t=${want.toFixed(2)}` : ''); } else if (film.readyState) film.currentTime = want;
+    if (fresh || film.error || !film.getAttribute('src') || !film.readyState) load(); else { placed = true; film.currentTime = want; }
     here(want);
   }
   function open(n, t = 0, { push = true } = {}) {
@@ -50,21 +51,20 @@ const Player = (() => {
   }
   const say = html => { wait.innerHTML = html; wait.hidden = !html; };
 
-  // Some servers can't send a film from the middle. Then fetch all of it first, and jump inside the copy.
-  async function fetchWhole() {
-    const id = ++tries, v = VIDEOS[cur - 1], mb = n => Math.round(n / 1e6);
-    try {
-      say('Loading the video'); const r = await fetch(me.videos + v.file + '.mp4'); if (!r.ok) throw new Error(r.status);
-      const all = +r.headers.get('content-length') || 0, parts = [], rd = r.body.getReader(); let got = 0, told = 0;
-      for (;;) { const { done, value } = await rd.read(); if (id !== tries) { rd.cancel(); return; } if (done) break; parts.push(value); got += value.length; if (got - told > 1e6) { told = got; say(`Loading the video: ${mb(got)}${all ? ' of ' + mb(all) : ''} MB`); } }
-      whole = URL.createObjectURL(new Blob(parts, { type: 'video/mp4' })); film.src = whole + (want ? `#t=${want.toFixed(2)}` : ''); say(''); if (dlg.open) film.play().catch(() => {});
-    } catch (e) { if (id === tries) say('This video didn’t load. Check your connection, then <button type="button" class="again">try again</button>'); }
+  // iPhones say "nothing to skip to yet" for a moment while a film opens, so only jump once the moment we want is really reachable.
+  function place() {
+    if (placed) return; if (Math.abs(film.currentTime - want) < 1.5) { placed = true; return; }
+    const r = film.seekable; for (let i = 0; i < r.length; i++) if (r.start(i) <= want && r.end(i) >= want) { placed = true; film.currentTime = want; return; }
   }
-  film.addEventListener('loadedmetadata', () => {
-    const r = film.seekable, can = r.length && r.end(r.length - 1) >= want - .5;
-    if (want > .5 && !can && !whole) fetchWhole(); else if (Math.abs(film.currentTime - want) > .3) film.currentTime = want;
+  for (const e of ['loadeddata', 'canplay', 'progress', 'durationchange', 'timeupdate']) film.addEventListener(e, place);
+  film.addEventListener('playing', () => { const id = film.src; setTimeout(() => { if (placed || film.src !== id) return; place(); if (!placed) { placed = true; film.currentTime = want; } }, 600); }); // still at the start: jump anyway
+  film.addEventListener('loadeddata', () => { // captions join once the film is open, so they can never stop it from opening
+    say(''); if (film.querySelector('track')) return; const cc = document.createElement('track'); Object.assign(cc, { kind: 'captions', srclang: 'en', label: 'English', src: me.videos + VIDEOS[cur - 1].file + '.vtt' }); film.append(cc);
   });
-  film.addEventListener('error', () => { if (!film.src || !film.error) return; if (!whole) fetchWhole(); else say('This video can’t play in this browser. Try an up-to-date Chrome, Safari, Edge or Firefox.'); });
+  film.addEventListener('error', () => {
+    if (!film.error || !cur) return; if (tries < 2) { load(true); film.play().catch(() => {}); return; }
+    say(`This video didn’t open (error ${film.error.code}). <button type="button" class="again">Try again</button> or <a href="${url()}${mark()}" target="_blank" rel="noopener">play it on its own page</a>.`);
+  });
 
   /** Fill in the stop we are at, and offer the matching part in 3D. */
   function here(t) {
@@ -74,12 +74,12 @@ const Player = (() => {
     const to = v.ch[i][3], see = $('.see'); see.hidden = !to; if (!to) return;
     see.href = me.engine + '#' + to.slice(1); see.textContent = (to[0] === '!' ? 'Try it in 3D: ' : 'See it in 3D: ') + to.slice(1).replace(/-/g, ' '); see.style.setProperty('--c', `var(--${v.ch[i][2]})`);
   }
-  film.addEventListener('timeupdate', () => { if (!film.seeking) here(film.currentTime); });
+  film.addEventListener('timeupdate', () => { if (placed && !film.seeking) here(film.currentTime); });
 
   // ---- wiring
   document.addEventListener('click', e => {
     const a = e.target.closest('a[data-v]'); if (a && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) { e.preventDefault(); open(+a.dataset.v, +a.dataset.t); return; }
-    if (e.target.closest('.player .shut')) close(); else if (e.target.closest('.player .again')) fetchWhole();
+    if (e.target.closest('.player .shut')) close(); else if (e.target.closest('.player .again')) { load(); film.play().catch(() => {}); }
     else if (me.engine === '' && e.target.closest('.player .see')) { e.preventDefault(); const to = e.target.closest('.see').hash.slice(1); close(); document.dispatchEvent(new CustomEvent('goto', { detail: to })); }
   });
   dlg.addEventListener('cancel', e => { e.preventDefault(); close(); });
