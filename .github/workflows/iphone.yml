@@ -3,7 +3,8 @@ on: { push: { branches: [iphone-test] } }
 permissions: { contents: read }
 jobs:
   play:
-    runs-on: macos-latest
+    strategy: { fail-fast: false, matrix: { mac: [macos-15, macos-14, macos-15-intel, macos-26] } }
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
